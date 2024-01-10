@@ -20,12 +20,13 @@ This was the planned order of roguelikes in the gallery:
 
 You can find more information about _Rogue_ and roguelikes at [_RogueBasin_](https://www.roguebasin.com/index.php/Main_Page). Many of these games are playable in the browser at the [Internet Archive](https://archive.org/).
 
-Due to the color pallet limitations in Bitsy, it was apparent that it would be very difficult to create rooms for the later roguelike variants because they are so dependent on different colors for monsters and items. So, the rooms are limited to the "classic" Rogue variants:
+_FFS 2024 update_: Due to the color pallet limitations in Bitsy, it was apparent that it would be very difficult to create rooms for the later roguelike variants because they are so dependent on different colors for monsters and items. So, the rooms are limited to the "classic" Rogue variants:
 * Rogue
 * Hack
 * UMoria
 * Larn
 * Omega
+
 These were all games designed for monochrome monitors, making implementation in Bitsy possible.
 
 ## Room size

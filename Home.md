@@ -33,3 +33,20 @@ These were all games designed for monochrome monitors, making implementation in 
 
 The other issue with Bitsy is the screen size limitation of 16 x 16. Most roguelikes consist of 3 rooms x 3 rooms connected by passages. The Bitsy display area is too small for that many dungeon rooms, so it was necessary to reduce the size of the roguelike levels to 2 rooms x 2 rooms. That would allow for room sizes up to 6 x 6, with leftover cells for passageways. (Still makes for a small map.)
 
+## Implementation notes
+
+### Rogue
+
+### Hack
+
+One element of _Hack_ that is hard to simulate in Bitsy is the annoying little dog that follows you around, gets in your way sometimes, and occasionally helps you fight monsters. Since the dog is effectively a second avatar, I'm not sure how to get around the limit of one avatar in Bitsy.
+ 
+### Moria
+
+In the game of _Moria_, you have to wield a lamp or a torch from your inventory to be able to see the walls of passageways. In order to avoid having to create an inventory management system for the _Moria_ level, I decided that the player will already be wielding a light source so the walls will appear as you traverse a passageway (as they do in _Rogue_ and _Hack_).
+
+_Moria_ also has an interesting dynamic where the map scrolls as you explore a level. The next level in the gallery (_Larn_) also scrolls, but it is a large chamber with many walls and passageways in it, not the Roguelike rooms and passageways that scroll. To provide some of the feel of _Moria_, I decided to expand the map to four rooms in Bitsy that have two-way exits to allow limited scrolling.
+
+### Larn
+
+### Omega
